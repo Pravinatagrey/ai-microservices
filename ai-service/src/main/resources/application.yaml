@@ -1,0 +1,18 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: ai-service
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+
+anthropic:
+  model: claude-3-5-haiku-20241022
+  api:
+    key: ${ANTHROPIC_API_KEY}
+    url: https://api.anthropic.com/v1/messages
+  

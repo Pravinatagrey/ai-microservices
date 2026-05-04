@@ -1,0 +1,6 @@
+rootProject.name = 'ai-microservices'
+
+include 'eureka-server'
+include 'api-gateway'
+include 'ai-service'
+include 'user-service'
